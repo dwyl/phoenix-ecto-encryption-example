@@ -65,7 +65,7 @@ defmodule Encryption.Mixfile do
       {:ecto_sql, "~> 3.13.2"},
       {:postgrex, ">= 0.15.13"},
 
-      {:argon2_elixir, "~> 4.1"},  # securely hashing & verifying passwords
+      {:argon2_elixir, "~> 5.0"},  # securely hashing & verifying passwords
       # Development dependencies:
 
       # Check test coverage: hex.pm/packages/excoveralls
